@@ -1,0 +1,74 @@
+# =================
+# Python ignores
+# =================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+
+# =================
+# Node.js ignores
+# =================
+# Dependencies
+node_modules/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build output
+.next/
+out/
+build/
+dist/
+
+# Coverage
+coverage/
+*.lcov
+
+# =================
+# IDEs / Editors
+# =================
+.vscode/
+.idea/
+*.swp
+
+# =================
+# OS files
+# =================
+.DS_Store
+Thumbs.db

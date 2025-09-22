@@ -1,0 +1,96 @@
+AI 101: Fundamentals and Business Impact 
+Course Overview: 
+• Duration: 1 month (2 sessions per week, 1.5-2 hours per session) 
+• Target Audience: Beginners in AI with an interest in applying AI in business. 
+• Goals: 
+1. Build foundational knowledge in AI, data, and tools. 
+2. Provide hands-on experience using Python in data science. 
+3. Develop understanding of machine learning and neural networks. 
+4. Explore AI applications in business and careers in the AI job market. 
+Please note: Each instructor may deliver a maximum of two sessions.
+ Week 1: Introduction to AI and Data 
+Session 1: Overview of AI 
+• Topics: 
+o What is AI? History and evolution. 
+o Key concepts: Machine Learning, Deep Learning, and Data Science. 
+o Types of AI: Narrow AI, General AI, and Super AI. 
+o AI applications in daily life and business (case studies). 
+o Ethical considerations and challenges in AI. 
+• Hands-On Activity: 
+o Explore AI tools like ChatGPT, DALL·E, or AI-generated text and images. 
+• Homework: 
+o Research and list three AI tools used in a business context. 
+Session 2: Introduction to Data and Data Types 
+• Topics: 
+o What is data? Importance in AI. 
+o Types of data: structured, unstructured, semi-structured. 
+o Examples of datasets in business (e.g., sales data, customer data). 
+o Data collection, preprocessing, and visualization basics. 
+• Hands-On Activity: 
+o Explore a simple dataset (e.g., from Kaggle) and visualize it using Google Sheets 
+or basic Python tools. 
+• Homework: 
+o Find a dataset online and describe its structure and use case. 
+Week 2: AI Tools and Python in Data Science 
+Session 3: AI Tools 
+• Topics: 
+o Overview of popular AI tools and platforms: 
+▪ Python libraries: Scikit-Learn, TensorFlow, PyTorch. 
+▪ No-code tools: AutoML, DataRobot. 
+▪ Cloud platforms: Google AI, AWS AI, Azure AI. 
+o Demonstration of a simple AI workflow using a no-code tool. 
+• Hands-On Activity: 
+o Use a no-code platform to analyze a dataset or build a prediction model. 
+• Homework: 
+o Explore one AI tool and prepare a short summary of its features. 
+Session 4: Using Python in Data Science 
+• Topics: 
+o Basics of Python for data science: pandas, numpy, matplotlib. 
+o Data manipulation: loading, cleaning, and analyzing datasets. 
+o Data visualization: creating charts and graphs. 
+• Hands-On Activity: 
+o Load and analyze a small dataset using pandas, then visualize insights using 
+matplotlib. 
+• Homework: 
+o Write a Python script to analyze a simple dataset (e.g., sales data). 
+Week 3: Fundamentals of Machine Learning and Neural Networks 
+Session 5: Basics of Machine Learning 
+• Topics: 
+o What is Machine Learning? Overview of supervised and unsupervised learning. 
+o Common algorithms: Linear Regression, Decision Trees, k-Means. 
+o Model evaluation metrics: accuracy, precision, recall. 
+• Hands-On Activity: 
+o Build a simple linear regression model using Scikit-Learn. 
+• Homework: 
+o Explore and summarize one real-world use case of machine learning. 
+Session 6: Introduction to Neural Networks 
+• Topics: 
+o Structure of a neural network: input, hidden, and output layers. 
+o How neural networks learn: weights, biases, and activation functions. 
+o Applications of neural networks: computer vision and NLP. 
+• Hands-On Activity: 
+o Train a simple neural network using TensorFlow or Keras. 
+• Homework: 
+o Research how neural networks are used in an industry of your choice. 
+Week 4: AI in Business and Careers 
+Session 7: AI in Business 
+• Topics: 
+o Real-world applications of AI in industries: healthcare, finance, retail, etc. 
+o AI for decision-making and automation. 
+o Case studies: AI-driven startups and corporations. 
+• Hands-On Activity: 
+o Build a simple business-related AI model (e.g., predicting customer churn). 
+• Homework: 
+o Identify an AI use case for your business or workplace. 
+Session 8: The AI Job Market and Careers 
+• Topics: 
+o Career paths in AI: Data Scientist, AI Engineer, AI Product Manager, etc. 
+o Key skills for AI jobs: Python, ML frameworks, data visualization. 
+o How to build a portfolio: projects, GitHub, online certifications. 
+o Insights into the AI job market and future trends. 
+• Final Activity: 
+o Present a short AI project idea or implementation to the class. 
+• Resources: 
+o Job boards, learning platforms, and free certifications. 
+• Wrap-Up: 
+o Feedback and course certificate distribution.
